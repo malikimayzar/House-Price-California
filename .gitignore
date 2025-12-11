@@ -1,0 +1,16 @@
+# Ignore Environment Folders
+venv/
+maliki/
+.venv/
+
+# Ignore Artifacts and Model Files (Optional, but recommended if models are too large)
+models/*.joblib
+*.pkl
+
+# Ignore Python specific files
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+# ==========================================================
+# FILE: requirements.txt
+# Daftar dependensi untuk Proyek Prediksi Harga Rumah
+# ==========================================================
+
+# 1. Inti Data & Numerik
+pandas
+numpy
+
+# 2. Machine Learning & Model
+scikit-learn
+joblib
+
+# 3. Visualisasi dan Analisis Data Eksplorasi (EDA)
+# Matplotlib dan Seaborn untuk visualisasi statis
+matplotlib
+seaborn
+# Plotly dan Streamlit/Altair untuk visualisasi interaktif
+plotly
+# Alat untuk profiling dan analisis data
+ydata-profiling
+missingno
+wordcloud
+
+# 4. Deployment Aplikasi Web (Streamlit)
+streamlit
+streamlit-option-menu
+
+# 5. Utilitas & Lain-lain
+# python-dotenv: Untuk mengelola variabel lingkungan (misalnya API Keys)
+python-dotenv
+# dateparser: Untuk parsing tanggal/waktu yang fleksibel
+dateparser
+# nltk: Biasanya digunakan untuk pemrosesan teks, mungkin untuk fitur deskriptif
+nltk 
+# xgboost: Model ML yang kuat (Gradient Boosting) - Alternatif dari Random Forest
+xgboost
